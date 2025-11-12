@@ -1,0 +1,37 @@
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PROBLEMATICA: 
+    El gimansio FOCUS quiere dejar de perseguir a los clientes para que paguen la cuota. Mucho de los
+    clientes se atrasan con el pago y el profesor tiene que mandandarles uno por uno que su cuota está
+    vencida.
+
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+ALGORITMO:
+    - Ingresar los dias de vencido
+    - Reconocer a los clientes que su cuota va a vencer en 5 dias
+    - Reconocer a los clientes que su cuota ya esta vencida 
+    - Enviar un mensaje predeterminado para cada caso automaticamente 
+
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+
+PSEUDOCODIGO:
+
+inicio
+
+        PASO 1: Ingresar los dias de vencido
+        Preguntar al usuario: "cuantos dias faltan para el vencimiento?"
+
+        PASO 2: Reconocer a los clientes que su cuota va a vencer en 5 dias
+        si pregunta es menor a 5 y mayor que 0 entonces a_vencer es verdadero, si no, es falso
+
+        PASO 3: Reconocer a los clientes que su cuota ya está vencida 
+        si pregunta es menor a 0 entonces vencido es verdadero, si no, es falso 
+
+        PASO 4: Enviar un mensaje predetermindo para cada caso automaticamente 
+        si a_vencer es verdadero entonces enviar mensaje que diga "tu cuota esta por vencerse en " + pregunta
+        en caso de que vencido sea verdadero enviar mensaje que diga "tu cuota esta vencida"
+
+
+
